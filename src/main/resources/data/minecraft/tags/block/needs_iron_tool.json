@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "cannonforge:bauxite",
+    "cannonforge:deepslate_bauxite",
+    "cannonforge:molybdenum_ore",
+    "cannonforge:deepslate_molybdenum_ore",
+    "cannonforge:titanium_ore",
+    "cannonforge:deepslate_titanium_ore",
+    "cannonforge:silver_ore",
+    "cannonforge:deepslate_silver_ore",
+    "cannonforge:platinum_ore",
+    "cannonforge:deepslate_platinum_ore",
+    "cannonforge:iridium_ore",
+    "cannonforge:deepslate_iridium_ore",
+    "cannonforge:rare_earth_ore",
+    "cannonforge:deepslate_rare_earth_ore",
+    "cannonforge:raw_aluminum_block",
+    "cannonforge:raw_molybdenum_block",
+    "cannonforge:raw_titanium_block",
+    "cannonforge:raw_silver_block",
+    "cannonforge:raw_platinum_block",
+    "cannonforge:raw_iridium_block"
+  ]
+}

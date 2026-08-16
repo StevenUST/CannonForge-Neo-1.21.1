@@ -1,0 +1,53 @@
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+
+.run/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Minecraft Modding ###
+run/
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+### CannonForge 自定义（沿用 1.20.1 版仓库的忽略项）###
+# 设计文档，只留本地，不 push
+ideas/
+# 本地密钥与配置
+.env
+.claude/
+# 杂项
+Extra/
+# runData 输出的 MC 资源，几 GB
+run-data/
+# Windows
+Thumbs.db

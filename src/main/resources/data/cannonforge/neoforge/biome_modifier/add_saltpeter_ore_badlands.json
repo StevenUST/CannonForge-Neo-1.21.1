@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_badlands",
+  "features": "cannonforge:saltpeter_ore_badlands",
+  "step": "underground_ores"
+}

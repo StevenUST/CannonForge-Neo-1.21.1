@@ -1,0 +1,24 @@
+{
+  "type": "cannonforge:companion_ore",
+  "config": {
+    "primary_targets": [
+      {
+        "target": { "predicate_type": "minecraft:tag_match", "tag": "minecraft:stone_ore_replaceables" },
+        "state": { "Name": "cannonforge:saltpeter_ore" }
+      }
+    ],
+    "primary_size": 10,
+    "primary_discard_chance_on_air_exposure": 0.0,
+    "companion_targets": [
+      {
+        "target": { "predicate_type": "minecraft:tag_match", "tag": "minecraft:stone_ore_replaceables" },
+        "state": { "Name": "cannonforge:sulfur_ore" }
+      }
+    ],
+    "companion_size": 8,
+    "companion_discard_chance_on_air_exposure": 0.0,
+    "companion_chance": 0.15,
+    "companion_offset_min": 5,
+    "companion_offset_max": 12
+  }
+}

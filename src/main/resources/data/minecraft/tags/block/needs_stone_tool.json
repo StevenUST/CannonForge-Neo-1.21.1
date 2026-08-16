@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "cannonforge:lead_ore",
+    "cannonforge:deepslate_lead_ore",
+    "cannonforge:saltpeter_ore",
+    "cannonforge:sulfur_ore",
+    "cannonforge:nether_sulfur_ore",
+    "cannonforge:raw_lead_block"
+  ]
+}
